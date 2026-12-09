@@ -12,9 +12,9 @@ https://dashboard-oceanus.onrender.com/
 - output/ : grafik dan tabel hasil analisis
 
 ## Cara Menjalankan
-1. pip install pandas matplotlib numpy openpyxl jinja2 ipykernel
-2. Buka notebook di VS Code atau Google Colab
-3. Pastikan file Excel satu folder dengan notebook, lalu Run All
+1. pip install pandas matplotlib numpy(phyton)
+3. Buka notebook di VS Code atau Google Colab
+4. Pastikan file Excel satu folder dengan notebook, lalu Run All
 
 ## Anggota
 - Nayla Syifa Tanjung (241401019)
